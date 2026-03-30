@@ -1,0 +1,6 @@
+.env
+memory/jarvis.db
+__pycache__/
+*.mp3
+*.wav
+jarvis.log
